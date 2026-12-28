@@ -630,10 +630,11 @@
     '</nav>';
   }
 
-  function demoNoticeHtml(count, noun) {
+  function demoNoticeHtml(count, noun, hint) {
     if (!count) return '';
     return '<div class="demo-notice">' + icon('sparkles') +
-      '<p>当前有 ' + count + ' 条带「示例」标记的' + noun + '，用于首次体验；长按卡片或在详情页底部即可删除。</p></div>';
+      '<p>当前有 ' + count + ' 条带「示例」标记的' + noun + '，用于首次体验；' +
+      (hint || '长按卡片或在详情页底部即可删除') + '</p></div>';
   }
 
   function emptyStateHtml(options) {
@@ -2944,7 +2945,7 @@
         actions: '<a class="btn btn-primary" href="#/todos/new">' + icon('plus') + '<span>新建待办</span></a>'
       });
     } else {
-      listHtml = (demoCount > 0 ? demoNoticeHtml(demoCount, '待办') : '') +
+      listHtml = (demoCount > 0 ? demoNoticeHtml(demoCount, '待办', '点卡片右侧的删除按钮即可删除') : '') +
         '<div class="todo-list">' + sorted.map(function (todo) { return todoCardHtml(todo, now); }).join('') + '</div>';
     }
     return '<div class="view view--todos" tabindex="-1">' +
