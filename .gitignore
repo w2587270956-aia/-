@@ -1,0 +1,18 @@
+# Local Android signing keys and intermediate build files (never commit secrets)
+android/keystore/
+android/.build/
+android/.toolchain/
+.toolchain/
+*.keystore
+*.jks
+*.idsig
+
+# Local tooling / editor / OS noise
+local.properties
+.gradle/
+node_modules/
+.idea/
+.vscode/
+*.log
+.DS_Store
+Thumbs.db
