@@ -2,7 +2,7 @@
 
 > **一句话简介**：把联系人、重要日子与待办放在本机，找人快一步、提醒不漏掉、聚会安排更有依据。
 
-[在线体验 Demo](https://w2587270956-aia.github.io/-/) · [下载 Android APK](https://github.com/w2587270956-aia/-/releases/latest/download/renmai-zhushou-v1.3.0.apk) · [产品说明页](https://w2587270956-aia.github.io/-/about.html) · [手机使用教程](./手机使用教程.md)
+[在线体验 Demo](https://w2587270956-aia.github.io/people-connection-helper/) · [下载 Android APK](https://github.com/w2587270956-aia/people-connection-helper/releases/latest/download/renmai-zhushou-v1.3.0.apk) · [产品说明页](https://w2587270956-aia.github.io/people-connection-helper/about.html) · [手机使用教程](./手机使用教程.md)
 
 一款手机端优先、完全本地运行的人脉与日程提醒应用：零依赖静态网页 + 可离线安装的 Android 壳，不登录、不联网、不上传任何联系人资料。
 
@@ -32,19 +32,19 @@
 
 ### 方式一：在线体验（无需安装）
 
-直接打开 [在线 Demo](https://w2587270956-aia.github.io/-/)，浏览器即可试用全部网页功能；首次打开会自动载入带「示例」标记的演示数据，可随时删除。
+直接打开 [在线 Demo](https://w2587270956-aia.github.io/people-connection-helper/)，浏览器即可试用全部网页功能；首次打开会自动载入带「示例」标记的演示数据，可随时删除。
 
 ### 方式二：Android 手机离线使用
 
-下载 [renmai-zhushou-v1.3.0.apk](https://github.com/w2587270956-aia/-/releases/latest/download/renmai-zhushou-v1.3.0.apk)（或在仓库 `dist/` 中直接下载），传到 Android 7.0+ 手机安装即可；APK 内置全部页面资源，不申请联网权限，安装后无需电脑和网络。安装步骤与常见问题见 [`手机使用教程.md`](./手机使用教程.md)。
+下载 [renmai-zhushou-v1.3.0.apk](https://github.com/w2587270956-aia/people-connection-helper/releases/latest/download/renmai-zhushou-v1.3.0.apk)（或在仓库 `dist/` 中直接下载），传到 Android 7.0+ 手机安装即可；APK 内置全部页面资源，不申请联网权限，安装后无需电脑和网络。安装步骤与常见问题见 [`手机使用教程.md`](./手机使用教程.md)。
 
 ### 方式三：本地运行网页版（零依赖）
 
 只需要 Python 3（或任意静态文件服务器），无需 npm、构建工具或后端：
 
 ```bash
-git clone https://github.com/w2587270956-aia/-.git
-cd -
+git clone https://github.com/w2587270956-aia/people-connection-helper.git
+cd people-connection-helper
 python -m http.server 4173
 ```
 
