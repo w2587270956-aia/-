@@ -38,7 +38,11 @@
 
 下载 [renmai-zhushou-v1.3.0.apk](https://github.com/w2587270956-aia/people-connection-helper/releases/latest/download/renmai-zhushou-v1.3.0.apk)（或在仓库 `dist/` 中直接下载），传到 Android 7.0+ 手机安装即可；APK 内置全部页面资源，不申请联网权限，安装后无需电脑和网络。安装步骤与常见问题见 [`手机使用教程.md`](./手机使用教程.md)。
 
-### 方式三：本地运行网页版（零依赖）
+### 方式三：iPhone 原生应用（Xcode 构建 IPA）
+
+仓库内置 iPhone / iPad 原生壳源码（`ios/`）。在 Mac 上用 Xcode 15+ 打开 `ios/RenmaiShouji.xcodeproj`，选择自己的 Apple Team 后连 iPhone 点 **Run** 即可安装为离线 App；需要分发时通过 **Product → Archive → Distribute App** 导出 `.ipa`。不想用 Mac 时，可在 iPhone Safari 打开在线 Demo 并「添加到主屏幕」获得独立图标与全屏体验。完整步骤见 [`手机使用教程.md`](./手机使用教程.md) 的 iPhone 章节与 [`ios/README.md`](./ios/README.md)。
+
+### 方式四：本地运行网页版（零依赖）
 
 只需要 Python 3（或任意静态文件服务器），无需 npm、构建工具或后端：
 
@@ -50,7 +54,7 @@ python -m http.server 4173
 
 打开 `http://localhost:4173/` 即可使用。应用使用相对路径与哈希路由（`#/home`、`#/contacts`、`#/todos` 等），无需服务器重写规则。
 
-### 方式四：Docker 一键预览（可选）
+### 方式五：Docker 一键预览（可选）
 
 不想安装 Python 时，一行命令启动静态服务：
 
@@ -298,7 +302,7 @@ powershell -ExecutionPolicy Bypass -File ".\android\build-apk.ps1" -VersionName 
 - 生理期推算仅依据上次开始日期与周期长度，仅供参考，不能替代医疗建议。
 - 活动分析基于本地规则表与参与者标签生成组织建议，不依赖外部服务，也不上传个人资料。
 - 网页版没有 Service Worker / PWA 离线缓存；Android 请安装 APK 离线使用。
-- 当前只提供 Android APK（本地自签名）与网页版；无 iOS 原生安装包（IPA）、无应用商店发布签名。
+- 当前提供 Android APK（本地自签名）、iPhone / iPad 原生壳源码（`ios/`，需在 Mac 上自行编译签名）与网页版；不提供预编译 IPA，也无应用商店发布签名。
 - 大数据量下的性能与 `localStorage` 容量边界未做压测。
 
 ---
